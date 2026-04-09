@@ -45,7 +45,7 @@ The form stores data in the `STUDENT-TABLE` relation within the `SCHOOL-DB` data
 - Integration with JsonPowerDB API
 - Responsive Bootstrap-based UI
 
-**GitHub Release**: [v1.0](https://github.com/yourprofile/student-enrollment-form/releases/tag/v1.0)
+**GitHub Release**: [v1.0](https://github.com/abhishek-mandal01/Student-Enrollment-Form)
 
 **Files**:
 - `forms.html` - Main form interface
